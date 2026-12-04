@@ -1,8 +1,8 @@
-import 'general.css'
+import './general.css'
 
-export default function Button({ label, className, onClick, icon }) {
+export default function Button({ label, className = '', onClick, icon }) {
   return (
-    <button className={className} onClick={onClick}>
+    <button className={`btn ${className}`} onClick={onClick}>
       {icon}
       {label}
     </button>

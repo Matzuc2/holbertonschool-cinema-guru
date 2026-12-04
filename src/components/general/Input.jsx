@@ -1,4 +1,4 @@
-import 'general.css'
+import './general.css'
 
 export default function Input ({label, type, classname, value, setValue, icon, inputAttributes}){
     function handleInput(event){
@@ -7,7 +7,7 @@ export default function Input ({label, type, classname, value, setValue, icon, i
     return (
         <>
             <label>{label}</label>
-            <input value={value} type={type} className={classname} onChange={handleInput}/>
+            <input value={value} type={type} className={classname ?? 'defaultInput'} onChange={handleInput}/>
         </>
     )
 }

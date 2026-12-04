@@ -1,4 +1,4 @@
-import 'general.css'
+import './general.css'
 
 export default function SearchBar ({ title, setTitle }) {
   function handleInput (event) {
@@ -7,8 +7,10 @@ export default function SearchBar ({ title, setTitle }) {
 
   return (
     <input
+    className='searchBar'
       type="text"
       value={title}
+      placeholder="Search Movies"
       onChange={handleInput}
     />
   )
